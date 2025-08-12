@@ -1,0 +1,6 @@
+.fastq
+.gz
+.sra
+amr/
+genome/
+prefetch/
